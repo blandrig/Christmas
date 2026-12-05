@@ -1,0 +1,601 @@
+{
+  "puzzle": {
+    "answers": {
+      "A": {
+        "1": "W",
+        "2": "O",
+        "3": "N",
+        "4": "D",
+        "5": "E",
+        "6": "R",
+        "7": "F",
+        "8": "U",
+        "9": "L",
+        "10": "",
+        "11": "",
+        "12": "B",
+        "13": "L",
+        "14": "E",
+        "15": "S",
+        "16": "S",
+        "17": "E",
+        "18": "D"
+      },
+      "B": {
+        "1": "",
+        "2": "",
+        "3": "O",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "O",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "E",
+        "13": "",
+        "14": "",
+        "15": "",
+        "16": "I",
+        "17": "",
+        "18": ""
+      },
+      "C": {
+        "1": "",
+        "2": "W",
+        "3": "",
+        "4": "J",
+        "5": "",
+        "6": "D",
+        "7": "R",
+        "8": "Y",
+        "9": "",
+        "10": "",
+        "11": "H",
+        "12": "",
+        "13": "C",
+        "14": "",
+        "15": "S",
+        "16": "A",
+        "17": "W",
+        "18": ""
+      },
+      "D": {
+        "1": "",
+        "2": "A",
+        "3": "",
+        "4": "E",
+        "5": "",
+        "6": "A",
+        "7": "",
+        "8": "A",
+        "9": "",
+        "10": "",
+        "11": "O",
+        "12": "",
+        "13": "A",
+        "14": "",
+        "15": "A",
+        "16": "",
+        "17": "A",
+        "18": ""
+      },
+      "E": {
+        "1": "P",
+        "2": "R",
+        "3": "I",
+        "4": "S",
+        "5": "O",
+        "6": "N",
+        "7": "",
+        "8": "C",
+        "9": "H",
+        "10": "I",
+        "11": "L",
+        "12": "D",
+        "13": "R",
+        "14": "E",
+        "15": "N",
+        "16": "",
+        "17": "N",
+        "18": ""
+      },
+      "F": {
+        "1": "",
+        "2": "I",
+        "3": "",
+        "4": "U",
+        "5": "",
+        "6": "C",
+        "7": "",
+        "8": "H",
+        "9": "",
+        "10": "",
+        "11": "L",
+        "12": "",
+        "13": "E",
+        "14": "",
+        "15": "T",
+        "16": "",
+        "17": "T",
+        "18": ""
+      },
+      "G": {
+        "1": "",
+        "2": "S",
+        "3": "",
+        "4": "S",
+        "5": "",
+        "6": "E",
+        "7": "A",
+        "8": "T",
+        "9": "",
+        "10": "",
+        "11": "Y",
+        "12": "",
+        "13": "Y",
+        "14": "",
+        "15": "A",
+        "16": "W",
+        "17": "A",
+        "18": "Y"
+      },
+      "H": {
+        "1": "",
+        "2": "",
+        "3": "B",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "N",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "F",
+        "13": "",
+        "14": "",
+        "15": "L",
+        "16": "I",
+        "17": "",
+        "18": ""
+      },
+      "I": {
+        "1": "",
+        "2": "B",
+        "3": "A",
+        "4": "L",
+        "5": "L",
+        "6": "A",
+        "7": "D",
+        "8": "S",
+        "9": "",
+        "10": "",
+        "11": "R",
+        "12": "I",
+        "13": "N",
+        "14": "G",
+        "15": "I",
+        "16": "N",
+        "17": "G",
+        "18": ""
+      },
+      "J": {
+        "1": "",
+        "2": "",
+        "3": "N",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "Y",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "V",
+        "13": "",
+        "14": "",
+        "15": "",
+        "16": "T",
+        "17": "",
+        "18": ""
+      },
+      "K": {
+        "1": "",
+        "2": "",
+        "3": "D",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "O",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "E",
+        "13": "",
+        "14": "",
+        "15": "",
+        "16": "E",
+        "17": "",
+        "18": ""
+      },
+      "L": {
+        "1": "",
+        "2": "W",
+        "3": "",
+        "4": "A",
+        "5": "",
+        "6": "R",
+        "7": "U",
+        "8": "M",
+        "9": "",
+        "10": "",
+        "11": "C",
+        "12": "",
+        "13": "C",
+        "14": "",
+        "15": "C",
+        "16": "R",
+        "17": "Y",
+        "18": ""
+      },
+      "M": {
+        "1": "",
+        "2": "H",
+        "3": "",
+        "4": "N",
+        "5": "",
+        "6": "O",
+        "7": "",
+        "8": "E",
+        "9": "",
+        "10": "",
+        "11": "A",
+        "12": "",
+        "13": "H",
+        "14": "",
+        "15": "A",
+        "16": "",
+        "17": "E",
+        "18": ""
+      },
+      "N": {
+        "1": "J",
+        "2": "I",
+        "3": "N",
+        "4": "G",
+        "5": "L",
+        "6": "Y",
+        "7": "",
+        "8": "R",
+        "9": "E",
+        "10": "I",
+        "11": "N",
+        "12": "D",
+        "13": "E",
+        "14": "E",
+        "15": "R",
+        "16": "",
+        "17": "A",
+        "18": ""
+      },
+      "O": {
+        "1": "",
+        "2": "T",
+        "3": "",
+        "4": "E",
+        "5": "",
+        "6": "A",
+        "7": "",
+        "8": "R",
+        "9": "",
+        "10": "",
+        "11": "D",
+        "12": "",
+        "13": "E",
+        "14": "",
+        "15": "O",
+        "16": "",
+        "17": "R",
+        "18": ""
+      },
+      "P": {
+        "1": "",
+        "2": "E",
+        "3": "",
+        "4": "L",
+        "5": "",
+        "6": "L",
+        "7": "A",
+        "8": "Y",
+        "9": "",
+        "10": "",
+        "11": "Y",
+        "12": "",
+        "13": "R",
+        "14": "",
+        "15": "L",
+        "16": "A",
+        "17": "S",
+        "18": "T"
+      },
+      "Q": {
+        "1": "",
+        "2": "",
+        "3": "O",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "I",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "Y",
+        "13": "",
+        "14": "",
+        "15": "",
+        "16": "L",
+        "17": "",
+        "18": ""
+      },
+      "R": {
+        "1": "W",
+        "2": "I",
+        "3": "Z",
+        "4": "Z",
+        "5": "A",
+        "6": "R",
+        "7": "D",
+        "8": "",
+        "9": "",
+        "10": "B",
+        "11": "R",
+        "12": "E",
+        "13": "N",
+        "14": "D",
+        "15": "A",
+        "16": "L",
+        "17": "E",
+        "18": "E"
+      }
+    },
+    "across": [
+      [
+        "1",
+        "Paul McCartney is simply having this kind of Christmastime",
+        "WONDERFUL"
+      ],
+      [
+        "4",
+        "Kelly Clarkson feels this emotion at Christmas",
+        "BLESSED"
+      ],
+      [
+        "8",
+        "“The air was … with summer heat” in The Three Drovers",
+        "DRY"
+      ],
+      [
+        "12",
+        "“I … Mummy Kissing Santa Claus”",
+        "SAW"
+      ],
+      [
+        "14",
+        "Joe was here, asking who’s making the Xmas gravy in a Paul Kelly song",
+        "PRISON"
+      ],
+      [
+        "15",
+        "Who are singing in Silver Bells?",
+        "CHILDREN"
+      ],
+      [
+        "16",
+        "Gloria Estefan and Rosie O’Donnell are gonna do this for Christmas",
+        "EAT"
+      ],
+      [
+        "18",
+        "First published in 1885, this Christmas carol is still a festive fave … In A Manger",
+        "AWAY"
+      ],
+      [
+        "22",
+        "Stylistic descriptor for slow and emotional Christmas songs—or any songs for that matter",
+        "BALLADS"
+      ],
+      [
+        "23",
+        "“The bells are … out for Christmas day” in Fairy Tale of New York",
+        "RINGING"
+      ],
+      [
+        "26",
+        "Good in eggnog and lyric preceding “pum pum pum” in Little Drummer Boy",
+        "RUM"
+      ],
+      [
+        "30",
+        "You’d better not do this because Santa Claus Is Coming to Town",
+        "CRY"
+      ],
+      [
+        "32",
+        "Jingle Bells are called this because they sound…",
+        "JINGLY"
+      ],
+      [
+        "33",
+        "Rudolph is a red-nosed one",
+        "REINDEER"
+      ],
+      [
+        "34",
+        "“The stars in the bright sky looked down where he …”",
+        "LAY"
+      ],
+      [
+        "36",
+        "Which Christmas was it that I gave you my heart in the WHAM! song?",
+        "LAST"
+      ],
+      [
+        "40",
+        "70s Brit rockers who Wish It Could Be Christmas Everyday",
+        "WIZZARD"
+      ],
+      [
+        "41",
+        "She was 13 years old when she recorded Rockin’ Around the Christmas Tree in 1958",
+        "BRENDALEE"
+      ]
+    ],
+    "down": [
+      [
+        "2",
+        "“… crib … a bed” in Away in a Manger lyrics",
+        "NO"
+      ],
+      [
+        "3",
+        "See 2 Down",
+        "FOR"
+      ],
+      [
+        "4",
+        "I’ll … Home For Christmas—the song beamed into space for astronauts in 1965",
+        "BE"
+      ],
+      [
+        "5",
+        "Snowman, by this Aussie pop diva, ranks in the Spotify Top 10 Xmas downloads of all time",
+        "SIA"
+      ],
+      [
+        "6",
+        "Happy Xmas (… Over), by Plastic Ono Band with the Harlem Community Choir",
+        "WARIS"
+      ],
+      [
+        "7",
+        "Silent Night focuses on the birth of this religious icon",
+        "JESUS"
+      ],
+      [
+        "8",
+        "Presumably, Dancer is a reindeer who likes to …",
+        "DANCE"
+      ],
+      [
+        "9",
+        "Eagles, Chicago and Christopher Cross all released Xmas songs in this breezy rock genre",
+        "YACHT"
+      ],
+      [
+        "10",
+        "Deck the Halls with boughs of this evergreen shrub",
+        "HOLLY"
+      ],
+      [
+        "11",
+        "Surname of singer with a song rated Greatest Holiday Song of All Time and 2 billion streams",
+        "CAREY"
+      ],
+      [
+        "12",
+        "Bearded bloke who “Never Made It Into Darwin” due to a cyclone on Christmas Day, 1974",
+        "SANTALI"
+      ],
+      [
+        "13",
+        "“I … Hippopotamus for Christmas”—a 1953 hit for 10-year-old Gayla Peevy",
+        "WANTA"
+      ],
+      [
+        "17",
+        "Frankie Avalon and Los Lobos both recorded original songs called “Christmas…”",
+        "ANDYOU"
+      ],
+      [
+        "19",
+        "Walking in this chilly seasonal Wonderland in a Christmas classic",
+        "WINTER"
+      ],
+      [
+        "20",
+        "“Do They Know It’s Christmas”—1984 charity song by this super group",
+        "BAND"
+      ],
+      [
+        "21",
+        "The number of gold rings gifted in The Twelve Days of Christmas",
+        "FIVE"
+      ],
+      [
+        "24",
+        "Bing Crosby is dreaming of this shade of Christmas",
+        "WHITE"
+      ],
+      [
+        "25",
+        "Celestial figure perched atop many a Christmas tree and one of Mendelssohn’s “harkers”",
+        "ANGEL"
+      ],
+      [
+        "26",
+        "By definition, Good King Wenceslas had this regal stature",
+        "ROYAL"
+      ],
+      [
+        "27",
+        "… Christmas Everybody is an enduring holiday hit by Slade",
+        "MERRY"
+      ],
+      [
+        "28",
+        "Dolly Parton song Hard … Christmas about doing it tough during the festive season",
+        "CANDY"
+      ],
+      [
+        "29",
+        "“Everyone telling you to be of good …”",
+        "CHEER"
+      ],
+      [
+        "30",
+        "A traditional Yuletide song and 1843 novella by Charles Dickens—“A Christmas …”",
+        "CAROL"
+      ],
+      [
+        "31",
+        "“Through the … we will all be together” from Have Yourself a Merry Little Christmas",
+        "YEARS"
+      ],
+      [
+        "35",
+        "See 20 Down",
+        "AID"
+      ],
+      [
+        "37",
+        "“… I Want for Christmas Is My Two Front Teeth”",
+        "ALL"
+      ],
+      [
+        "38",
+        "Judy Garland also followed the Yellow Brick Road in this fantastical land",
+        "OZ"
+      ],
+      [
+        "39",
+        "O Come All … Faithful",
+        "YE"
+      ]
+    ]
+  },
+  "spotifyLinks": {}
+}
